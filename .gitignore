@@ -1,0 +1,20 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets & API credentials
+.env
+kaggle.json
+*.key
+
+# Raw & intermediate data
+data/
+data_backup
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
